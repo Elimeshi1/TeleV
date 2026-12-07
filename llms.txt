@@ -1,15 +1,16 @@
 # TeleV
 
-> TeleV is a free Telegram app for Android TV and Google TV. It shows the videos and live streams from a user's Telegram channels, groups and chats on the TV, with full remote control (D-pad) navigation. Telegram has no official Android TV app; TeleV is an independent, unofficial app built on TDLib, Telegram's official open-source library.
+> TeleV is a free Telegram app for Android TV, Google TV and Amazon Fire TV. It shows the videos and live streams from a user's Telegram channels, groups and chats on the TV, with full remote control (D-pad) navigation. Telegram has no official Android TV app; TeleV is an independent, unofficial app built on TDLib, Telegram's official open-source library.
 
 Key facts:
 
 - Platform: Android TV and Google TV, Android 8.0 or newer. The same app also installs on Android phones and tablets, with a touch interface. Available on Google Play: https://play.google.com/store/apps/details?id=com.telev.tv
+- Amazon Fire TV: Fire OS 7 or newer, from the Amazon Appstore: https://www.amazon.com/dp/B0GXFMZG3T. Fire TV models with Vega OS are not supported.
 - Current version: 1.1.2
 - Price: free.
 - Supported devices: Chromecast with Google TV, Google TV Streamer, Nvidia Shield TV, Xiaomi Mi Box, and Sony, TCL, Hisense and Philips Android TV / Google TV smart TVs.
-- Not supported: Samsung (Tizen), LG (webOS), Amazon Fire TV, Roku, Apple TV. On those TVs, a Chromecast with Google TV adds TeleV.
-- Sign-in: scan a QR code with the Telegram phone app (Settings → Devices → Link Desktop Device), or use a phone number. Two-step verification is supported.
+- Not supported: Samsung (Tizen), LG (webOS), Fire TV models with Vega OS, Roku, Apple TV. On those TVs, a Chromecast with Google TV adds TeleV.
+- Sign-in: scan a QR code with the Telegram phone app (Settings → Devices → Add Device), or use a phone number. Two-step verification is supported.
 - Features: video playback from channels, groups and chats; live streams and video chats in real time with switching between active streams; continue watching (remembers the audio and subtitle tracks); playback speed; audio and subtitle track selection with adjustable subtitle size; favorite channels; search public channels; archived chats; MTProto and SOCKS5 proxies for networks that block Telegram.
 - Phone and tablet features: "Continue on TV" hands the current video or live stream to TeleV on a TV on the same network and Telegram account, from the same position; offline video downloads; picture-in-picture; lock-screen and notification media controls.
 - Viewer only: TeleV can't send messages and never uses the microphone or camera.
