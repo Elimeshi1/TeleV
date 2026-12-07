@@ -103,7 +103,7 @@ a:hover { color: #7cc9ff; }
   font-size: clamp(17px, 2.2vw, 21px);
   color: var(--muted); max-width: 680px; margin: 0 auto 32px;
 }
-.hero .cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.hero .cta, .band .cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
 .hero .note { margin-top: 14px; font-size: 14px; color: var(--muted); }
 .hero-shot {
   margin: 56px auto 0; width: 100%; max-width: 1040px;
