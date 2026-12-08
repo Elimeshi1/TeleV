@@ -330,7 +330,8 @@
           hint: 'Open Settings on your TV. If you see a Google Play Store icon, you have Android TV or Google TV.',
           options: [
             { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
-            { value: 'other', label: 'Other / I\'m not sure' }
+            { value: 'other', label: 'Other system' },
+            { value: 'unsure', label: 'I\'m not sure' }
           ]
         },
         tcl: {
@@ -339,7 +340,8 @@
           options: [
             { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
             { value: 'roku', label: 'Roku' },
-            { value: 'other', label: 'Other / I\'m not sure' }
+            { value: 'other', label: 'Other system' },
+            { value: 'unsure', label: 'I\'m not sure' }
           ]
         },
         hisense: {
@@ -349,8 +351,19 @@
             { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
             { value: 'roku', label: 'Roku' },
             { value: 'vidaa', label: 'VIDAA' },
-            { value: 'fire-tv', label: 'Fire TV' },
-            { value: 'other', label: 'Other / I\'m not sure' }
+            { value: 'fire-tv', label: 'Fire TV (has Amazon Appstore)' },
+            { value: 'other', label: 'Other system' },
+            { value: 'unsure', label: 'I\'m not sure' }
+          ]
+        },
+        xiaomi: {
+          title: 'What operating system does your Xiaomi TV or box have?',
+          hint: 'Open Settings on your device. If you see a Google Play Store icon, you have Android TV or Google TV. Fire TV models show the Amazon Appstore.',
+          options: [
+            { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
+            { value: 'fire-tv', label: 'Fire TV (has Amazon Appstore)' },
+            { value: 'other', label: 'Other system' },
+            { value: 'unsure', label: 'I\'m not sure' }
           ]
         },
         philips: {
@@ -359,7 +372,8 @@
           options: [
             { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
             { value: 'saphi', label: 'Saphi' },
-            { value: 'other', label: 'Other / I\'m not sure' }
+            { value: 'other', label: 'Other system' },
+            { value: 'unsure', label: 'I\'m not sure' }
           ]
         },
         panasonic: {
@@ -368,7 +382,8 @@
           options: [
             { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
             { value: 'fire-tv', label: 'Fire TV (has Amazon Appstore)' },
-            { value: 'other', label: 'Other / I\'m not sure' }
+            { value: 'other', label: 'Other system' },
+            { value: 'unsure', label: 'I\'m not sure' }
           ]
         },
         toshiba: {
@@ -377,7 +392,8 @@
           options: [
             { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
             { value: 'fire-tv', label: 'Fire TV (has Amazon Appstore)' },
-            { value: 'other', label: 'Other / I\'m not sure' }
+            { value: 'other', label: 'Other system' },
+            { value: 'unsure', label: 'I\'m not sure' }
           ]
         },
         sharp: {
@@ -386,7 +402,8 @@
           options: [
             { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
             { value: 'roku', label: 'Roku' },
-            { value: 'other', label: 'Other / I\'m not sure' }
+            { value: 'other', label: 'Other system' },
+            { value: 'unsure', label: 'I\'m not sure' }
           ]
         }
       };
@@ -524,12 +541,24 @@
                   text: 'Get it on Google Play'
                 }]
               };
+            } else if (os === 'unsure') {
+              return {
+                compatible: false,
+                title: 'Check your TV',
+                message: 'Look for the <strong>Google Play Store</strong> app on your Sony TV. If you have it, TeleV will work. You can also check in Settings → About for "Android TV" or "Google TV".',
+                extraInfo: 'If your TV has the Google Play Store, install TeleV from there. If you\'re still not sure, try installing it:',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dsony-unsure',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }]
+              };
             } else {
               return {
                 compatible: false,
                 title: 'Not on this model',
                 message: 'This Sony TV can\'t run Android apps.',
-                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong>, <strong>Google TV Streamer</strong>, or <strong>Fire TV Stick</strong> (Fire OS 7 or newer) to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
               };
             }
 
@@ -551,14 +580,30 @@
                 compatible: false,
                 title: 'Not directly',
                 message: 'TCL Roku TVs can\'t run Android apps like TeleV.',
-                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong>, <strong>Google TV Streamer</strong>, or <strong>Fire TV Stick</strong> (Fire OS 7 or newer) to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            } else if (os === 'unsure') {
+              return {
+                compatible: false,
+                title: 'Check your TV',
+                message: 'Look for the <strong>Google Play Store</strong> app on your TCL TV. If you have it, TeleV will work. You can also check in Settings → About for "Android TV" or "Google TV".',
+                extraInfo: 'If your TV has the Google Play Store, install TeleV from there. If you\'re still not sure, try installing it:',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dtcl-unsure',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }, {
+                  url: 'https://www.amazon.com/dp/B0GXFMZG3T',
+                  svg: amazonSVG,
+                  text: 'Get it on Amazon Appstore'
+                }]
               };
             } else {
               return {
                 compatible: false,
                 title: 'Not on this model',
                 message: 'This TCL TV can\'t run Android apps.',
-                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong>, <strong>Google TV Streamer</strong>, or <strong>Fire TV Stick</strong> (Fire OS 7 or newer) to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
               };
             }
 
@@ -592,29 +637,89 @@
                 compatible: false,
                 title: 'Not directly',
                 message: 'Hisense Roku TVs can\'t run Android apps like TeleV.',
-                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong>, <strong>Google TV Streamer</strong>, or <strong>Fire TV Stick</strong> (Fire OS 7 or newer) to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            } else if (os === 'vidaa') {
+              return {
+                compatible: false,
+                title: 'Not directly',
+                message: 'Hisense VIDAA TVs can\'t run Android apps like TeleV.',
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong>, <strong>Google TV Streamer</strong>, or <strong>Fire TV Stick</strong> (Fire OS 7 or newer) to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            } else if (os === 'unsure') {
+              return {
+                compatible: false,
+                title: 'Check your TV',
+                message: 'Look for the <strong>Google Play Store</strong> or <strong>Amazon Appstore</strong> app on your Hisense TV. If you have the Play Store, you have Android TV. If you have the Amazon Appstore, you have Fire TV. Check in Settings → About to confirm.',
+                extraInfo: 'If your TV has one of these stores, try installing TeleV:',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dhisense-unsure',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }, {
+                  url: 'https://www.amazon.com/dp/B0GXFMZG3T',
+                  svg: amazonSVG,
+                  text: 'Get it on Amazon Appstore'
+                }]
               };
             } else {
               return {
                 compatible: false,
                 title: 'Not on this model',
                 message: 'This Hisense TV can\'t run Android apps.',
-                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong>, <strong>Google TV Streamer</strong>, or <strong>Fire TV Stick</strong> (Fire OS 7 or newer) to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
               };
             }
 
           case 'xiaomi':
-            return {
-              compatible: true,
-              title: 'Yes!',
-              message: 'Xiaomi TVs and TV boxes run Android TV and can run TeleV.',
-              extraInfo: 'Open the Google Play Store on your device, search for <strong>TeleV</strong>, and install it. You need Android 8.0 or newer.',
-              buttons: [{
-                url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dxiaomi',
-                svg: playStoreSVG,
-                text: 'Get it on Google Play'
-              }]
-            };
+            if (os === 'android') {
+              return {
+                compatible: true,
+                title: 'Yes!',
+                message: 'Your Xiaomi TV or box with Android TV or Google TV can run TeleV.',
+                extraInfo: 'Open the Google Play Store on your device, search for <strong>TeleV</strong>, and install it. You need Android 8.0 or newer.',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dxiaomi-android',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }]
+              };
+            } else if (os === 'fire-tv') {
+              return {
+                compatible: true,
+                title: 'Yes!',
+                message: 'Your Xiaomi Fire TV can run TeleV from the Amazon Appstore.',
+                extraInfo: 'Open the Amazon Appstore on your TV, search for <strong>TeleV</strong>, and install it. You need Fire OS 7 or newer.',
+                buttons: [{
+                  url: 'https://www.amazon.com/dp/B0GXFMZG3T',
+                  svg: amazonSVG,
+                  text: 'Get it on Amazon Appstore'
+                }]
+              };
+            } else if (os === 'unsure') {
+              return {
+                compatible: false,
+                title: 'Check your device',
+                message: 'Look for the <strong>Google Play Store</strong> or <strong>Amazon Appstore</strong> app on your Xiaomi device. If you have the Play Store, you have Android TV. If you have the Amazon Appstore, you have Fire TV. Check in Settings → About to confirm.',
+                extraInfo: 'If your device has one of these stores, try installing TeleV:',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dxiaomi-unsure',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }, {
+                  url: 'https://www.amazon.com/dp/B0GXFMZG3T',
+                  svg: amazonSVG,
+                  text: 'Get it on Amazon Appstore'
+                }]
+              };
+            } else {
+              return {
+                compatible: false,
+                title: 'Not on this model',
+                message: 'This Xiaomi device can\'t run Android apps.',
+                extraInfo: `To watch Telegram on your TV, connect a <strong>Chromecast with Google TV</strong>, <strong>Google TV Streamer</strong>, or <strong>Fire TV Stick</strong> (Fire OS 7 or newer) to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            }
 
           case 'philips':
             if (os === 'android') {
@@ -629,12 +734,31 @@
                   text: 'Get it on Google Play'
                 }]
               };
+            } else if (os === 'saphi') {
+              return {
+                compatible: false,
+                title: 'Not directly',
+                message: 'Philips Saphi TVs can\'t run Android apps like TeleV.',
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong>, <strong>Google TV Streamer</strong>, or <strong>Fire TV Stick</strong> (Fire OS 7 or newer) to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            } else if (os === 'unsure') {
+              return {
+                compatible: false,
+                title: 'Check your TV',
+                message: 'Look for the <strong>Google Play Store</strong> app on your Philips TV. If you have it, TeleV will work. You can also check in Settings → About for "Android TV" or "Google TV".',
+                extraInfo: 'If your TV has the Google Play Store, install TeleV from there. If you\'re still not sure, try installing it:',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dphilips-unsure',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }]
+              };
             } else {
               return {
                 compatible: false,
                 title: 'Not on this model',
                 message: 'This Philips TV can\'t run Android apps.',
-                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong>, <strong>Google TV Streamer</strong>, or <strong>Fire TV Stick</strong> (Fire OS 7 or newer) to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
               };
             }
 
@@ -663,12 +787,28 @@
                   text: 'Get it on Amazon Appstore'
                 }]
               };
+            } else if (os === 'unsure') {
+              return {
+                compatible: false,
+                title: 'Check your TV',
+                message: 'Look for the <strong>Google Play Store</strong> or <strong>Amazon Appstore</strong> app on your Panasonic TV. If you have the Play Store, you have Android TV. If you have the Amazon Appstore, you have Fire TV. Check in Settings → About to confirm.',
+                extraInfo: 'If your TV has one of these stores, try installing TeleV:',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dpanasonic-unsure',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }, {
+                  url: 'https://www.amazon.com/dp/B0GXFMZG3T',
+                  svg: amazonSVG,
+                  text: 'Get it on Amazon Appstore'
+                }]
+              };
             } else {
               return {
                 compatible: false,
                 title: 'Not on this model',
                 message: 'This Panasonic TV can\'t run Android apps.',
-                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong>, <strong>Google TV Streamer</strong>, or <strong>Fire TV Stick</strong> (Fire OS 7 or newer) to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
               };
             }
 
@@ -690,14 +830,26 @@
                 compatible: false,
                 title: 'Not directly',
                 message: 'Sharp Roku TVs can\'t run Android apps like TeleV.',
-                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong>, <strong>Google TV Streamer</strong>, or <strong>Fire TV Stick</strong> (Fire OS 7 or newer) to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            } else if (os === 'unsure') {
+              return {
+                compatible: false,
+                title: 'Check your TV',
+                message: 'Look for the <strong>Google Play Store</strong> app on your Sharp TV. If you have it, TeleV will work. You can also check in Settings → About for "Android TV" or "Google TV".',
+                extraInfo: 'If your TV has the Google Play Store, install TeleV from there. If you\'re still not sure, try installing it:',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dsharp-unsure',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }]
               };
             } else {
               return {
                 compatible: false,
                 title: 'Not on this model',
                 message: 'This Sharp TV can\'t run Android apps.',
-                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong>, <strong>Google TV Streamer</strong>, or <strong>Fire TV Stick</strong> (Fire OS 7 or newer) to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
               };
             }
 
@@ -726,12 +878,28 @@
                   text: 'Get it on Amazon Appstore'
                 }]
               };
+            } else if (os === 'unsure') {
+              return {
+                compatible: false,
+                title: 'Check your TV',
+                message: 'Look for the <strong>Google Play Store</strong> or <strong>Amazon Appstore</strong> app on your Toshiba TV. If you have the Play Store, you have Android TV. If you have the Amazon Appstore, you have Fire TV. Check in Settings → About to confirm.',
+                extraInfo: 'If your TV has one of these stores, try installing TeleV:',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dtoshiba-unsure',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }, {
+                  url: 'https://www.amazon.com/dp/B0GXFMZG3T',
+                  svg: amazonSVG,
+                  text: 'Get it on Amazon Appstore'
+                }]
+              };
             } else {
               return {
                 compatible: false,
                 title: 'Not on this model',
                 message: 'This Toshiba TV can\'t run Android apps.',
-                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong>, <strong>Google TV Streamer</strong>, or <strong>Fire TV Stick</strong> (Fire OS 7 or newer) to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
               };
             }
 
