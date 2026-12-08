@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Can I get Telegram on my TV? Check your TV in 10 seconds – TeleV</title>
+  <meta name="description" content="Find out if Telegram works on your smart TV in 10 seconds. Check compatibility for Samsung, LG, Sony, TCL, Fire TV, Android TV, Roku, Apple TV and more.">
+  <link rel="canonical" href="https://telev.app/check/">
+  <meta name="theme-color" content="#070d16">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/img/logo-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TeleV">
+  <meta property="og:title" content="Can I get Telegram on my TV?">
+  <meta property="og:description" content="Find out if Telegram works on your smart TV in 10 seconds. Check compatibility for Samsung, LG, Sony, TCL, Fire TV, Android TV, Roku, Apple TV and more.">
+  <meta property="og:url" content="https://telev.app/check/">
+  <meta property="og:image" content="https://telev.app/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="/assets/style.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I watch Telegram on a Samsung TV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not directly. Samsung TVs run Tizen and can't run Android apps. Connect a Chromecast with Google TV or Google TV Streamer to your TV and install TeleV on it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I watch Telegram on an LG TV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not directly. LG TVs run webOS and can't run Android apps. Connect a Chromecast with Google TV or Google TV Streamer to your TV and install TeleV on it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I watch Telegram on Android TV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Any Android TV or Google TV device with Android 8.0 or newer can run TeleV from the Google Play Store."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I watch Telegram on Fire TV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, if your Fire TV runs Fire OS 7 or newer. TeleV is available on the Amazon Appstore. Newer models with Vega OS can't run Android apps."
+      }
+    }
+  ]
+}
+  </script>
+
+  <style>
+    .checker-container {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 48px 0;
+    }
+    .checker-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+    .question {
+      margin-bottom: 24px;
+    }
+    .question h2 {
+      font-size: 20px;
+      margin: 0 0 16px;
+      color: var(--text);
+    }
+    .question p {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .brand-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .brand-btn {
+      background: var(--bg-2);
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 12px;
+      color: var(--text);
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all .15s ease;
+      text-align: center;
+    }
+    .brand-btn:hover, .brand-btn:focus {
+      background: var(--surface);
+      border-color: var(--brand);
+      outline: none;
+    }
+    .brand-btn.selected {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #fff;
+    }
+    .os-options {
+      display: grid;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .os-btn {
+      background: var(--bg-2);
+      border: 2px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      color: var(--text);
+      font-size: 15px;
+      cursor: pointer;
+      transition: all .15s ease;
+      text-align: left;
+    }
+    .os-btn:hover, .os-btn:focus {
+      background: var(--surface);
+      border-color: var(--brand);
+      outline: none;
+    }
+    .os-btn.selected {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #fff;
+    }
+    .hidden {
+      display: none;
+    }
+    .result {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      margin-top: 24px;
+    }
+    .result.yes {
+      border-color: #10b981;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.08), rgba(16, 185, 129, 0.02));
+    }
+    .result.no {
+      border-color: #f59e0b;
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.08), rgba(245, 158, 11, 0.02));
+    }
+    .result h3 {
+      margin: 0 0 12px;
+      font-size: 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .result h3 .icon {
+      font-size: 32px;
+    }
+    .result p {
+      margin: 0 0 20px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .result p:last-of-type {
+      margin-bottom: 0;
+    }
+    .result .cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      background: var(--bg-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all .15s ease;
+      text-decoration: none;
+    }
+    .share-btn:hover, .share-btn:focus {
+      background: var(--surface);
+      border-color: var(--brand);
+      color: var(--text);
+      outline: none;
+    }
+    .share-btn svg {
+      width: 18px;
+      height: 18px;
+    }
+    @media (max-width: 640px) {
+      .checker-box {
+        padding: 24px 20px;
+      }
+      .brand-grid {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 8px;
+      }
+      .brand-btn {
+        padding: 12px 10px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="TeleV home">
+        <img src="/assets/img/logo-192.png" alt="" width="34" height="34">
+        <span>Tele<span class="v">V</span></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a class="hide-sm" href="/#features">Features</a>
+        <a class="hide-sm" href="/#faq">FAQ</a>
+        <a class="nav-tg" href="https://t.me/telev"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.43 3.6a1.2 1.2 0 0 0-1.23-.18L2.86 10.3a.9.9 0 0 0 .07 1.69l4.2 1.33 1.6 5.05a.9.9 0 0 0 1.5.36l2.36-2.3 4.43 3.26a1.2 1.2 0 0 0 1.88-.71l2.94-14.2a1.2 1.2 0 0 0-.41-1.18ZM9.6 14.06l-.53 3.2-1.1-3.66 9.6-6.1-7.97 6.56Z"/></svg>Updates</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="article">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">TeleV</a> › TV compatibility checker</nav>
+    <div class="checker-container">
+      <h1>Can I get Telegram on my TV?</h1>
+      <p class="lead">Find out if your TV can run TeleV in 10 seconds.</p>
+
+      <div class="checker-box">
+        <div class="question" id="brand-question">
+          <h2>What brand is your TV?</h2>
+          <div class="brand-grid" id="brand-grid" role="radiogroup" aria-label="TV brand">
+            <button type="button" class="brand-btn" data-brand="samsung" role="radio" aria-checked="false">Samsung</button>
+            <button type="button" class="brand-btn" data-brand="lg" role="radio" aria-checked="false">LG</button>
+            <button type="button" class="brand-btn" data-brand="sony" role="radio" aria-checked="false">Sony</button>
+            <button type="button" class="brand-btn" data-brand="tcl" role="radio" aria-checked="false">TCL</button>
+            <button type="button" class="brand-btn" data-brand="hisense" role="radio" aria-checked="false">Hisense</button>
+            <button type="button" class="brand-btn" data-brand="xiaomi" role="radio" aria-checked="false">Xiaomi</button>
+            <button type="button" class="brand-btn" data-brand="philips" role="radio" aria-checked="false">Philips</button>
+            <button type="button" class="brand-btn" data-brand="panasonic" role="radio" aria-checked="false">Panasonic</button>
+            <button type="button" class="brand-btn" data-brand="sharp" role="radio" aria-checked="false">Sharp</button>
+            <button type="button" class="brand-btn" data-brand="toshiba" role="radio" aria-checked="false">Toshiba</button>
+            <button type="button" class="brand-btn" data-brand="vizio" role="radio" aria-checked="false">Vizio</button>
+            <button type="button" class="brand-btn" data-brand="roku-tv" role="radio" aria-checked="false">Roku TV</button>
+            <button type="button" class="brand-btn" data-brand="fire-tv" role="radio" aria-checked="false">Amazon Fire TV</button>
+            <button type="button" class="brand-btn" data-brand="chromecast" role="radio" aria-checked="false">Chromecast / Google TV</button>
+            <button type="button" class="brand-btn" data-brand="nvidia-shield" role="radio" aria-checked="false">Nvidia Shield</button>
+            <button type="button" class="brand-btn" data-brand="onn" role="radio" aria-checked="false">Onn</button>
+            <button type="button" class="brand-btn" data-brand="android-box" role="radio" aria-checked="false">Other Android TV box</button>
+            <button type="button" class="brand-btn" data-brand="apple-tv" role="radio" aria-checked="false">Apple TV</button>
+            <button type="button" class="brand-btn" data-brand="unknown" role="radio" aria-checked="false">I don't know</button>
+          </div>
+        </div>
+
+        <div class="question hidden" id="os-question">
+          <h2 id="os-question-title">What operating system does your TV have?</h2>
+          <p id="os-hint"></p>
+          <div class="os-options" id="os-options" role="radiogroup" aria-label="TV operating system"></div>
+        </div>
+      </div>
+
+      <div id="result-container"></div>
+
+      <button type="button" class="share-btn hidden" id="share-btn" aria-label="Share this checker">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+          <path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"/>
+        </svg>
+        Share this checker
+      </button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 TeleV</span>
+      <nav aria-label="Footer">
+        <a href="/guide/watch-telegram-on-tv/">How to watch Telegram on TV</a>
+        <a href="/guide/telegram-live-streams-on-tv/">Live streams on TV</a>
+        <a href="/guide/cast-telegram-to-tv/">Cast Telegram to TV</a>
+        <a href="/guide/telegram-apk-android-tv/">Telegram APK for Android TV</a>
+        <a href="/devices/">Supported devices</a>
+        <a href="/privacy/">Privacy policy</a>
+        <a href="/terms/">Terms of use</a>
+        <a href="/accessibility/">Accessibility</a>
+        <a href="/legal/">Legal</a>
+        <a href="https://t.me/telev">Telegram updates channel</a>
+        <a href="mailto:support@telev.app">Contact</a>
+      </nav>
+      <p class="disclaimer">TeleV is an unofficial third-party app and is not affiliated with or endorsed by Telegram. Telegram is a trademark of Telegram FZ-LLC. Google Play and Android TV are trademarks of Google LLC. Amazon, Fire TV and Amazon Appstore are trademarks of Amazon.com, Inc. or its affiliates.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      const brandBtns = document.querySelectorAll('.brand-btn');
+      const osQuestion = document.getElementById('os-question');
+      const osQuestionTitle = document.getElementById('os-question-title');
+      const osHint = document.getElementById('os-hint');
+      const osOptions = document.getElementById('os-options');
+      const resultContainer = document.getElementById('result-container');
+      const shareBtn = document.getElementById('share-btn');
+
+      let selectedBrand = null;
+      let selectedOS = null;
+
+      const multiOSBrands = {
+        sony: {
+          title: 'What operating system does your Sony TV have?',
+          hint: 'Open Settings on your TV. If you see a Google Play Store icon, you have Android TV or Google TV.',
+          options: [
+            { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
+            { value: 'other', label: 'Other / I\'m not sure' }
+          ]
+        },
+        tcl: {
+          title: 'What operating system does your TCL TV have?',
+          hint: 'Open Settings on your TV. If you see a Google Play Store icon, you have Android TV or Google TV.',
+          options: [
+            { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
+            { value: 'roku', label: 'Roku' },
+            { value: 'other', label: 'Other / I\'m not sure' }
+          ]
+        },
+        hisense: {
+          title: 'What operating system does your Hisense TV have?',
+          hint: 'Open Settings on your TV. If you see a Google Play Store icon, you have Android TV or Google TV.',
+          options: [
+            { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
+            { value: 'roku', label: 'Roku' },
+            { value: 'vidaa', label: 'VIDAA' },
+            { value: 'fire-tv', label: 'Fire TV' },
+            { value: 'other', label: 'Other / I\'m not sure' }
+          ]
+        },
+        philips: {
+          title: 'What operating system does your Philips TV have?',
+          hint: 'Open Settings on your TV. If you see a Google Play Store icon, you have Android TV or Google TV.',
+          options: [
+            { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
+            { value: 'saphi', label: 'Saphi' },
+            { value: 'other', label: 'Other / I\'m not sure' }
+          ]
+        },
+        panasonic: {
+          title: 'What operating system does your Panasonic TV have?',
+          hint: 'Open Settings on your TV. If you see a Google Play Store icon, you have Android TV or Google TV. Fire TV models show the Amazon Appstore.',
+          options: [
+            { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
+            { value: 'fire-tv', label: 'Fire TV (has Amazon Appstore)' },
+            { value: 'other', label: 'Other / I\'m not sure' }
+          ]
+        },
+        toshiba: {
+          title: 'What operating system does your Toshiba TV have?',
+          hint: 'Open Settings on your TV. If you see a Google Play Store icon, you have Android TV or Google TV. Fire TV models show the Amazon Appstore.',
+          options: [
+            { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
+            { value: 'fire-tv', label: 'Fire TV (has Amazon Appstore)' },
+            { value: 'other', label: 'Other / I\'m not sure' }
+          ]
+        },
+        sharp: {
+          title: 'What operating system does your Sharp TV have?',
+          hint: 'Open Settings on your TV. If you see a Google Play Store icon, you have Android TV or Google TV.',
+          options: [
+            { value: 'android', label: 'Android TV / Google TV (has Google Play Store)' },
+            { value: 'roku', label: 'Roku' },
+            { value: 'other', label: 'Other / I\'m not sure' }
+          ]
+        }
+      };
+
+      brandBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+          selectBrand(this.dataset.brand);
+        });
+      });
+
+      function selectBrand(brand) {
+        selectedBrand = brand;
+        selectedOS = null;
+        resultContainer.innerHTML = '';
+        
+        brandBtns.forEach(btn => {
+          btn.classList.remove('selected');
+          btn.setAttribute('aria-checked', 'false');
+        });
+        document.querySelector(`[data-brand="${brand}"]`).classList.add('selected');
+        document.querySelector(`[data-brand="${brand}"]`).setAttribute('aria-checked', 'true');
+
+        if (multiOSBrands[brand]) {
+          showOSQuestion(brand);
+        } else {
+          osQuestion.classList.add('hidden');
+          showResult(brand, null);
+        }
+      }
+
+      function showOSQuestion(brand) {
+        const config = multiOSBrands[brand];
+        osQuestionTitle.textContent = config.title;
+        osHint.textContent = config.hint;
+        
+        osOptions.innerHTML = '';
+        config.options.forEach(opt => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'os-btn';
+          btn.dataset.os = opt.value;
+          btn.setAttribute('role', 'radio');
+          btn.setAttribute('aria-checked', 'false');
+          btn.textContent = opt.label;
+          btn.addEventListener('click', function() {
+            selectOS(opt.value);
+          });
+          osOptions.appendChild(btn);
+        });
+
+        osQuestion.classList.remove('hidden');
+        osOptions.querySelector('.os-btn').focus();
+      }
+
+      function selectOS(os) {
+        selectedOS = os;
+        
+        const osBtns = osOptions.querySelectorAll('.os-btn');
+        osBtns.forEach(btn => {
+          btn.classList.remove('selected');
+          btn.setAttribute('aria-checked', 'false');
+        });
+        document.querySelector(`[data-os="${os}"]`).classList.add('selected');
+        document.querySelector(`[data-os="${os}"]`).setAttribute('aria-checked', 'true');
+
+        showResult(selectedBrand, os);
+      }
+
+      function showResult(brand, os) {
+        let result = getCompatibilityResult(brand, os);
+        
+        const isYes = result.compatible;
+        const resultClass = isYes ? 'yes' : 'no';
+        const icon = isYes ? '✓' : '⚠';
+        
+        let html = `
+          <div class="result ${resultClass}">
+            <h3><span class="icon">${icon}</span> ${result.title}</h3>
+            <p>${result.message}</p>
+        `;
+
+        if (result.extraInfo) {
+          html += `<p>${result.extraInfo}</p>`;
+        }
+
+        if (result.buttons && result.buttons.length > 0) {
+          html += '<div class="cta">';
+          result.buttons.forEach(btn => {
+            html += `<a class="btn btn-play" href="${btn.url}">${btn.svg}${btn.text}</a>`;
+          });
+          html += '</div>';
+        }
+
+        html += '</div>';
+        
+        resultContainer.innerHTML = html;
+        shareBtn.classList.remove('hidden');
+        
+        resultContainer.querySelector('.result').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+
+      function getCompatibilityResult(brand, os) {
+        const playStoreSVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.6 1.9 13.4 12l-9.8 10.1a1.6 1.6 0 0 1-.6-1.3V3.2c0-.5.2-1 .6-1.3Z"/><path fill="#34A853" d="M3.6 1.9c.5-.4 1.2-.5 1.9-.1l11.3 6.5-3.4 3.7Z"/><path fill="#FBBC04" d="m16.8 8.3 3.5 2c1.3.8 1.3 2.6 0 3.4l-3.5 2-3.4-3.7Z"/><path fill="#EA4335" d="M13.4 12l3.4 3.7-11.3 6.5c-.7.4-1.4.3-1.9-.1Z"/></svg>';
+        const amazonSVG = '<svg viewBox="0 0 24 24" fill="none" stroke="#ff9900" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 20.5h8"/><path fill="#ff9900" d="m10.3 8 4.2 2.5-4.2 2.5Z"/></svg>';
+
+        const devicesLink = '<a href="/devices/">See supported devices</a>';
+
+        switch(brand) {
+          case 'samsung':
+            return {
+              compatible: false,
+              title: 'Not directly',
+              message: 'Samsung TVs run Tizen and can\'t run Android apps like TeleV.',
+              extraInfo: `To watch Telegram on your Samsung TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+            };
+
+          case 'lg':
+            return {
+              compatible: false,
+              title: 'Not directly',
+              message: 'LG TVs run webOS and can\'t run Android apps like TeleV.',
+              extraInfo: `To watch Telegram on your LG TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+            };
+
+          case 'sony':
+            if (os === 'android') {
+              return {
+                compatible: true,
+                title: 'Yes!',
+                message: 'Your Sony TV with Android TV or Google TV can run TeleV.',
+                extraInfo: 'Open the Google Play Store on your TV, search for <strong>TeleV</strong>, and install it. You need Android 8.0 or newer.',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dsony-android',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }]
+              };
+            } else {
+              return {
+                compatible: false,
+                title: 'Not on this model',
+                message: 'This Sony TV can\'t run Android apps.',
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            }
+
+          case 'tcl':
+            if (os === 'android') {
+              return {
+                compatible: true,
+                title: 'Yes!',
+                message: 'Your TCL TV with Android TV or Google TV can run TeleV.',
+                extraInfo: 'Open the Google Play Store on your TV, search for <strong>TeleV</strong>, and install it. You need Android 8.0 or newer.',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dtcl-android',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }]
+              };
+            } else if (os === 'roku') {
+              return {
+                compatible: false,
+                title: 'Not directly',
+                message: 'TCL Roku TVs can\'t run Android apps like TeleV.',
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            } else {
+              return {
+                compatible: false,
+                title: 'Not on this model',
+                message: 'This TCL TV can\'t run Android apps.',
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            }
+
+          case 'hisense':
+            if (os === 'android') {
+              return {
+                compatible: true,
+                title: 'Yes!',
+                message: 'Your Hisense TV with Android TV or Google TV can run TeleV.',
+                extraInfo: 'Open the Google Play Store on your TV, search for <strong>TeleV</strong>, and install it. You need Android 8.0 or newer.',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dhisense-android',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }]
+              };
+            } else if (os === 'fire-tv') {
+              return {
+                compatible: true,
+                title: 'Yes!',
+                message: 'Your Hisense Fire TV can run TeleV from the Amazon Appstore.',
+                extraInfo: 'Open the Amazon Appstore on your TV, search for <strong>TeleV</strong>, and install it. You need Fire OS 7 or newer.',
+                buttons: [{
+                  url: 'https://www.amazon.com/dp/B0GXFMZG3T',
+                  svg: amazonSVG,
+                  text: 'Get it on Amazon Appstore'
+                }]
+              };
+            } else if (os === 'roku') {
+              return {
+                compatible: false,
+                title: 'Not directly',
+                message: 'Hisense Roku TVs can\'t run Android apps like TeleV.',
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            } else {
+              return {
+                compatible: false,
+                title: 'Not on this model',
+                message: 'This Hisense TV can\'t run Android apps.',
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            }
+
+          case 'xiaomi':
+            return {
+              compatible: true,
+              title: 'Yes!',
+              message: 'Xiaomi TVs and TV boxes run Android TV and can run TeleV.',
+              extraInfo: 'Open the Google Play Store on your device, search for <strong>TeleV</strong>, and install it. You need Android 8.0 or newer.',
+              buttons: [{
+                url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dxiaomi',
+                svg: playStoreSVG,
+                text: 'Get it on Google Play'
+              }]
+            };
+
+          case 'philips':
+            if (os === 'android') {
+              return {
+                compatible: true,
+                title: 'Yes!',
+                message: 'Your Philips TV with Android TV or Google TV can run TeleV.',
+                extraInfo: 'Open the Google Play Store on your TV, search for <strong>TeleV</strong>, and install it. You need Android 8.0 or newer.',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dphilips-android',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }]
+              };
+            } else {
+              return {
+                compatible: false,
+                title: 'Not on this model',
+                message: 'This Philips TV can\'t run Android apps.',
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            }
+
+          case 'panasonic':
+            if (os === 'android') {
+              return {
+                compatible: true,
+                title: 'Yes!',
+                message: 'Your Panasonic TV with Android TV or Google TV can run TeleV.',
+                extraInfo: 'Open the Google Play Store on your TV, search for <strong>TeleV</strong>, and install it. You need Android 8.0 or newer.',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dpanasonic-android',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }]
+              };
+            } else if (os === 'fire-tv') {
+              return {
+                compatible: true,
+                title: 'Yes!',
+                message: 'Your Panasonic Fire TV can run TeleV from the Amazon Appstore.',
+                extraInfo: 'Open the Amazon Appstore on your TV, search for <strong>TeleV</strong>, and install it. You need Fire OS 7 or newer.',
+                buttons: [{
+                  url: 'https://www.amazon.com/dp/B0GXFMZG3T',
+                  svg: amazonSVG,
+                  text: 'Get it on Amazon Appstore'
+                }]
+              };
+            } else {
+              return {
+                compatible: false,
+                title: 'Not on this model',
+                message: 'This Panasonic TV can\'t run Android apps.',
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            }
+
+          case 'sharp':
+            if (os === 'android') {
+              return {
+                compatible: true,
+                title: 'Yes!',
+                message: 'Your Sharp TV with Android TV or Google TV can run TeleV.',
+                extraInfo: 'Open the Google Play Store on your TV, search for <strong>TeleV</strong>, and install it. You need Android 8.0 or newer.',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dsharp-android',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }]
+              };
+            } else if (os === 'roku') {
+              return {
+                compatible: false,
+                title: 'Not directly',
+                message: 'Sharp Roku TVs can\'t run Android apps like TeleV.',
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            } else {
+              return {
+                compatible: false,
+                title: 'Not on this model',
+                message: 'This Sharp TV can\'t run Android apps.',
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            }
+
+          case 'toshiba':
+            if (os === 'android') {
+              return {
+                compatible: true,
+                title: 'Yes!',
+                message: 'Your Toshiba TV with Android TV or Google TV can run TeleV.',
+                extraInfo: 'Open the Google Play Store on your TV, search for <strong>TeleV</strong>, and install it. You need Android 8.0 or newer.',
+                buttons: [{
+                  url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dtoshiba-android',
+                  svg: playStoreSVG,
+                  text: 'Get it on Google Play'
+                }]
+              };
+            } else if (os === 'fire-tv') {
+              return {
+                compatible: true,
+                title: 'Yes!',
+                message: 'Your Toshiba Fire TV can run TeleV from the Amazon Appstore.',
+                extraInfo: 'Open the Amazon Appstore on your TV, search for <strong>TeleV</strong>, and install it. You need Fire OS 7 or newer.',
+                buttons: [{
+                  url: 'https://www.amazon.com/dp/B0GXFMZG3T',
+                  svg: amazonSVG,
+                  text: 'Get it on Amazon Appstore'
+                }]
+              };
+            } else {
+              return {
+                compatible: false,
+                title: 'Not on this model',
+                message: 'This Toshiba TV can\'t run Android apps.',
+                extraInfo: `To watch Telegram on this TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+              };
+            }
+
+          case 'vizio':
+            return {
+              compatible: false,
+              title: 'Not directly',
+              message: 'Vizio TVs run SmartCast and can\'t run Android apps like TeleV.',
+              extraInfo: `To watch Telegram on your Vizio TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+            };
+
+          case 'roku-tv':
+            return {
+              compatible: false,
+              title: 'Not directly',
+              message: 'Roku TVs can\'t run Android apps like TeleV.',
+              extraInfo: `To watch Telegram on your Roku TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+            };
+
+          case 'fire-tv':
+            return {
+              compatible: true,
+              title: 'Yes!',
+              message: 'Fire TV devices with Fire OS 7 or newer can run TeleV.',
+              extraInfo: 'Open the Amazon Appstore on your Fire TV, search for <strong>TeleV</strong>, and install it. To check your Fire OS version, open Settings → My Fire TV → About. <strong>Note:</strong> Newer models with Vega OS, such as the Fire TV Stick 4K Select, can\'t run Android apps and aren\'t supported.',
+              buttons: [{
+                url: 'https://www.amazon.com/dp/B0GXFMZG3T',
+                svg: amazonSVG,
+                text: 'Get it on Amazon Appstore'
+              }]
+            };
+
+          case 'chromecast':
+            return {
+              compatible: true,
+              title: 'Yes!',
+              message: 'Chromecast with Google TV and Google TV Streamer are fully supported.',
+              extraInfo: 'Open the Google Play Store, search for <strong>TeleV</strong>, and install it.',
+              buttons: [{
+                url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dchromecast',
+                svg: playStoreSVG,
+                text: 'Get it on Google Play'
+              }]
+            };
+
+          case 'nvidia-shield':
+            return {
+              compatible: true,
+              title: 'Yes!',
+              message: 'Nvidia Shield TV runs Android TV and can run TeleV.',
+              extraInfo: 'Open the Google Play Store on your Shield, search for <strong>TeleV</strong>, and install it.',
+              buttons: [{
+                url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dshield',
+                svg: playStoreSVG,
+                text: 'Get it on Google Play'
+              }]
+            };
+
+          case 'onn':
+            return {
+              compatible: true,
+              title: 'Yes!',
+              message: 'Onn Android TV boxes run Google TV and can run TeleV.',
+              extraInfo: 'Open the Google Play Store on your Onn device, search for <strong>TeleV</strong>, and install it.',
+              buttons: [{
+                url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Donn',
+                svg: playStoreSVG,
+                text: 'Get it on Google Play'
+              }]
+            };
+
+          case 'android-box':
+            return {
+              compatible: true,
+              title: 'Yes!',
+              message: 'Android TV boxes with the Google Play Store can run TeleV.',
+              extraInfo: 'Open the Google Play Store on your device, search for <strong>TeleV</strong>, and install it. You need Android 8.0 or newer.',
+              buttons: [{
+                url: 'https://play.google.com/store/apps/details?id=com.telev.tv&referrer=utm_source%3Dtelev.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcheck%26utm_content%3Dandroid-box',
+                svg: playStoreSVG,
+                text: 'Get it on Google Play'
+              }]
+            };
+
+          case 'apple-tv':
+            return {
+              compatible: false,
+              title: 'Not directly',
+              message: 'Apple TV runs tvOS and can\'t run Android apps like TeleV.',
+              extraInfo: `To watch Telegram on your TV, connect a <strong>Chromecast with Google TV</strong> or <strong>Google TV Streamer</strong> to your TV's HDMI port and install TeleV on it. ${devicesLink}.`
+            };
+
+          case 'unknown':
+            return {
+              compatible: false,
+              title: 'Check your TV for the Google Play Store',
+              message: 'TeleV works on any TV or device with the <strong>Google Play Store</strong> and Android 8.0 or newer, or Fire TV devices with the Amazon Appstore and Fire OS 7 or newer.',
+              extraInfo: 'On your TV, go to Settings and look for a Google Play Store icon or Android TV / Google TV branding. If your TV has the Play Store, TeleV will work. If not, you can add a Chromecast with Google TV or Google TV Streamer to any TV. ' + devicesLink + '.'
+            };
+
+          default:
+            return {
+              compatible: false,
+              title: 'Unknown device',
+              message: 'We don\'t have information about this device.',
+              extraInfo: devicesLink + ' for the full list of compatible devices.'
+            };
+        }
+      }
+
+      shareBtn.addEventListener('click', function() {
+        const shareData = {
+          title: 'Can I get Telegram on my TV?',
+          text: 'Find out if your TV can run TeleV in 10 seconds',
+          url: 'https://telev.app/check/'
+        };
+
+        if (navigator.share) {
+          navigator.share(shareData).catch(() => {});
+        } else {
+          navigator.clipboard.writeText('https://telev.app/check/').then(() => {
+            const originalText = shareBtn.innerHTML;
+            shareBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Link copied!';
+            setTimeout(() => {
+              shareBtn.innerHTML = originalText;
+            }, 2000);
+          });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
