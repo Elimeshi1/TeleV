@@ -7,7 +7,17 @@
   </url>
   <url>
     <loc>https://telev.app/guide/watch-telegram-on-tv/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/guide/ver-telegram-en-la-tv/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ar/guide/watch-telegram-on-tv/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
