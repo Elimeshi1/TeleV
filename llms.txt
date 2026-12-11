@@ -27,6 +27,15 @@ Key facts:
 - [Telegram APK for Android TV](https://telev.app/guide/telegram-apk-android-tv/): why Telegram isn't in the Play Store on TVs, sideloading the APK, and the TV-app alternative
 - [Which TVs can run Telegram](https://telev.app/devices/): supported and unsupported devices
 
+## Sign-in help
+
+- [Sign-in help](https://telev.app/help/): all sign-in problems, also in Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Malay, Hindi, Russian, Uzbek, Amharic and Hebrew
+- [Where is my Telegram login code?](https://telev.app/help/telegram-login-code/): the code comes in the Telegram app, in the chat named "Telegram", not by SMS; use the newest code
+- [How to sign in to Telegram on TV](https://telev.app/help/sign-in/): QR code on a TV, phone number on a phone, phone number format
+- [Telegram "too many attempts"](https://telev.app/help/too-many-attempts/): why Telegram pauses new codes, how long, and signing in with the QR code meanwhile
+- [Telegram two-step verification password on TV](https://telev.app/help/two-step-verification/): typing it with a remote and resetting it
+- [TeleV can't connect to Telegram](https://telev.app/help/cant-connect/): network checks, proxies and VPN where Telegram is blocked
+
 ## Legal
 
 - [Privacy Policy](https://telev.app/privacy/)
