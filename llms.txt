@@ -26,6 +26,24 @@ Key facts:
 - [How to cast or mirror Telegram to a TV](https://telev.app/guide/cast-telegram-to-tv/): Telegram's Chromecast button, screen mirroring, Telegram Web, HDMI and a native app compared
 - [Telegram APK for Android TV](https://telev.app/guide/telegram-apk-android-tv/): why Telegram isn't in the Play Store on TVs, sideloading the APK, and the TV-app alternative
 - [Which TVs can run Telegram](https://telev.app/devices/): supported and unsupported devices
+- [Got a new Android TV? 12 free apps to install first](https://telev.app/guide/best-apps-new-android-tv/): free apps worth installing on a new Android TV or Google TV, also in Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Malay, Hindi, Russian, Uzbek, Amharic, Hebrew, Arabic
+
+## Home page in other languages
+
+- [Spanish](https://telev.app/es/)
+- [Portuguese](https://telev.app/pt/)
+- [French](https://telev.app/fr/)
+- [German](https://telev.app/de/)
+- [Italian](https://telev.app/it/)
+- [Turkish](https://telev.app/tr/)
+- [Indonesian](https://telev.app/id/)
+- [Malay](https://telev.app/ms/)
+- [Hindi](https://telev.app/hi/)
+- [Russian](https://telev.app/ru/)
+- [Uzbek](https://telev.app/uz/)
+- [Amharic](https://telev.app/am/)
+- [Hebrew](https://telev.app/he/)
+- [Arabic](https://telev.app/ar/)
 
 ## Sign-in help
 
