@@ -6,7 +6,6 @@ Key facts:
 
 - Platform: Android TV and Google TV, Android 8.0 or newer. The same app also installs on Android phones and tablets, with a touch interface. Available on Google Play: https://play.google.com/store/apps/details?id=com.telev.tv
 - Amazon Fire TV: Fire OS 7 or newer, from the Amazon Appstore: https://www.amazon.com/dp/B0GXFMZG3T. Fire TV models with Vega OS are not supported.
-- Current version: 1.1.2
 - Price: free.
 - Supported devices: Chromecast with Google TV, Google TV Streamer, Nvidia Shield TV, Xiaomi Mi Box, and Sony, TCL, Hisense and Philips Android TV / Google TV smart TVs.
 - Not supported: Samsung (Tizen), LG (webOS), Fire TV models with Vega OS, Roku, Apple TV. On those TVs, a Chromecast with Google TV adds TeleV.
