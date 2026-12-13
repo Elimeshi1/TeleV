@@ -21,7 +21,7 @@ Key facts:
 ## Guides
 
 - [How to watch Telegram on TV](https://telev.app/guide/watch-telegram-on-tv/): step-by-step installation and sign-in on Android TV, Google TV and Fire TV, also in Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Malay, Hindi, Russian, Ukrainian, Polish, Vietnamese, Uzbek, Amharic, Hebrew and Arabic
-- [How to watch Telegram live streams on TV](https://telev.app/guide/telegram-live-streams-on-tv/): watching live broadcasts and video chats
+- [How to watch Telegram live streams on TV](https://telev.app/guide/telegram-live-streams-on-tv/): watching live broadcasts and video chats (also in es, pt, fr, de, it, tr, id, ms, hi, ru, uk, pl, vi, uz, am, he, ar: https://telev.app/<lang>/guide/telegram-live-streams-on-tv/)
 - [How to cast or mirror Telegram to a TV](https://telev.app/guide/cast-telegram-to-tv/): Telegram's Chromecast button, screen mirroring, Telegram Web, HDMI and a native app compared
 - [Telegram APK for Android TV](https://telev.app/guide/telegram-apk-android-tv/): why Telegram isn't in the Play Store on TVs, sideloading the APK, and the TV-app alternative
 - [Which TVs can run Telegram](https://telev.app/devices/): supported and unsupported devices
