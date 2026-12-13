@@ -6,7 +6,6 @@ Key facts:
 
 - Platform: Android TV and Google TV, Android 8.0 or newer. The same app also installs on Android phones and tablets, with a touch interface. Available on Google Play: https://play.google.com/store/apps/details?id=com.telev.tv
 - Amazon Fire TV: Fire OS 7 or newer, from the Amazon Appstore: https://www.amazon.com/dp/B0GXFMZG3T. Fire TV models with Vega OS are not supported.
-- Current version: 1.1.2
 - Price: free.
 - Supported devices: Chromecast with Google TV, Google TV Streamer, Nvidia Shield TV, Xiaomi Mi Box, and Sony, TCL, Hisense and Philips Android TV / Google TV smart TVs.
 - Not supported: Samsung (Tizen), LG (webOS), Fire TV models with Vega OS, Roku, Apple TV. On those TVs, a Chromecast with Google TV adds TeleV.
@@ -21,11 +20,12 @@ Key facts:
 
 ## Guides
 
-- [How to watch Telegram on TV](https://telev.app/guide/watch-telegram-on-tv/): step-by-step installation and sign-in on Android TV and Google TV
+- [How to watch Telegram on TV](https://telev.app/guide/watch-telegram-on-tv/): step-by-step installation and sign-in on Android TV, Google TV and Fire TV, also in Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Malay, Hindi, Russian, Ukrainian, Polish, Vietnamese, Uzbek, Amharic, Hebrew and Arabic
 - [How to watch Telegram live streams on TV](https://telev.app/guide/telegram-live-streams-on-tv/): watching live broadcasts and video chats
 - [How to cast or mirror Telegram to a TV](https://telev.app/guide/cast-telegram-to-tv/): Telegram's Chromecast button, screen mirroring, Telegram Web, HDMI and a native app compared
 - [Telegram APK for Android TV](https://telev.app/guide/telegram-apk-android-tv/): why Telegram isn't in the Play Store on TVs, sideloading the APK, and the TV-app alternative
 - [Which TVs can run Telegram](https://telev.app/devices/): supported and unsupported devices
+- [Telegram on your TV, brand by brand](https://telev.app/tv/): whether TeleV runs on each TV brand and how to set it up, in all 18 site languages
 - [Got a new Android TV? 12 free apps to install first](https://telev.app/guide/best-apps-new-android-tv/): free apps worth installing on a new Android TV or Google TV, also in Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Malay, Hindi, Russian, Uzbek, Amharic, Hebrew, Arabic
 
 ## Home page in other languages
@@ -40,14 +40,30 @@ Key facts:
 - [Malay](https://telev.app/ms/)
 - [Hindi](https://telev.app/hi/)
 - [Russian](https://telev.app/ru/)
+- [Ukrainian](https://telev.app/uk/)
+- [Polish](https://telev.app/pl/)
+- [Vietnamese](https://telev.app/vi/)
 - [Uzbek](https://telev.app/uz/)
 - [Amharic](https://telev.app/am/)
 - [Hebrew](https://telev.app/he/)
 - [Arabic](https://telev.app/ar/)
 
+## Telegram on TV by brand
+
+- [Telegram on Samsung TV](https://telev.app/tv/samsung/): not supported (Tizen); add a Google TV or Fire TV device
+- [Telegram on LG TV](https://telev.app/tv/lg/): not supported (webOS); add a Google TV or Fire TV device
+- [Telegram on Sony TV](https://telev.app/tv/sony/): Bravia Android TV and Google TV models supported (Android 8.0 or newer)
+- [Telegram on TCL TV](https://telev.app/tv/tcl/): Google TV, Android TV and Fire TV models supported; Roku models need a streaming device
+- [Telegram on Hisense TV](https://telev.app/tv/hisense/): Google TV, Android TV and Fire TV models supported; VIDAA and Roku models are not
+- [Telegram on Philips TV](https://telev.app/tv/philips/): Android TV and Google TV models supported; Titan OS, Saphi and Roku models are not
+- [Telegram on Xiaomi TV](https://telev.app/tv/xiaomi/): international Xiaomi TVs, Mi Box and TV Sticks supported; China-market models without Google Play are not
+- [Telegram on Chromecast](https://telev.app/tv/chromecast/): Chromecast with Google TV and Google TV Streamer supported; older cast-only Chromecasts are not
+- [Telegram on Fire TV](https://telev.app/tv/fire-tv/): Fire OS 7 or newer from the Amazon Appstore; Vega OS models are not supported
+- [Telegram on Nvidia Shield](https://telev.app/tv/nvidia-shield/): all Shield TV models supported
+
 ## Sign-in help
 
-- [Sign-in help](https://telev.app/help/): all sign-in problems, also in Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Malay, Hindi, Russian, Uzbek, Amharic and Hebrew
+- [Sign-in help](https://telev.app/help/): all sign-in problems, also in Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Malay, Hindi, Russian, Ukrainian, Polish, Vietnamese, Uzbek, Amharic and Hebrew
 - [Where is my Telegram login code?](https://telev.app/help/telegram-login-code/): TeleV never gets the code by SMS (since Feb 2023 Telegram sends SMS/call codes only to its official apps); it comes in the Telegram app, in the chat named "Telegram"; if the account is signed in nowhere else, sign in to the official app first; use the newest code
 - [How to sign in to Telegram on TV](https://telev.app/help/sign-in/): QR code on a TV, phone number on a phone, phone number format
 - [Telegram "too many attempts"](https://telev.app/help/too-many-attempts/): why Telegram pauses new codes, how long, and signing in with the QR code meanwhile
