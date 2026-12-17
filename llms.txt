@@ -20,7 +20,7 @@ Key facts:
 
 ## Guides
 
-- [How to watch Telegram on TV](https://telev.app/guide/watch-telegram-on-tv/): step-by-step installation and sign-in on Android TV, Google TV and Fire TV, also in Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Malay, Hindi, Russian, Ukrainian, Polish, Vietnamese, Uzbek, Amharic, Hebrew and Arabic
+- [How to watch Telegram on TV](https://telev.app/guide/watch-telegram-on-tv/): step-by-step installation and sign-in on Android TV, Google TV and Fire TV, also in Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Malay, Hindi, Russian, Ukrainian, Polish, Vietnamese, Uzbek, Amharic, Hebrew, Arabic, Japanese and Korean
 - [How to watch Telegram live streams on TV](https://telev.app/guide/telegram-live-streams-on-tv/): watching live broadcasts and video chats (also in es, pt, fr, de, it, tr, id, ms, hi, ru, uk, pl, vi, uz, am, he, ar: https://telev.app/<lang>/guide/telegram-live-streams-on-tv/)
 - [Free kit for Telegram channel admins](https://telev.app/for-channels/): a ready post and a website button that let a channel's subscribers watch its videos and live streams on TV (also in es, pt, fr, de, it, tr, id, ms, hi, ru, uk, pl, vi, uz, am, he, ar: https://telev.app/<lang>/for-channels/)
 - [Free Telegram QR code generator](https://telev.app/telegram-qr-code/): makes a QR code for a Telegram channel, group, bot, invite link or post link in the browser, with PNG and SVG downloads (also in es, pt, fr, de, it, tr, id, ms, hi, ru, uk, pl, vi, uz, am, he, ar: https://telev.app/<lang>/telegram-qr-code/)
@@ -30,7 +30,7 @@ Key facts:
 - [Can I get Telegram on my TV?](https://telev.app/check/): a 10-second checker that answers by TV brand and system (also in es, pt, fr, de, it, tr, id, ms, hi, ru, uk, pl, vi, uz, am, he, ar: https://telev.app/<lang>/check/)
 - Cast or mirror Telegram to a TV, localized: https://telev.app/<lang>/guide/cast-telegram-to-tv/ for es, pt, fr, de, it, tr, id, ms, hi, ru, uk, pl, vi, uz, am, he, ar
 - [Telegram on your TV, brand by brand](https://telev.app/tv/): whether TeleV runs on each TV brand and how to set it up, in all 18 site languages
-- [Got a new Android TV? 12 free apps to install first](https://telev.app/guide/best-apps-new-android-tv/): free apps worth installing on a new Android TV or Google TV, also in Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Malay, Hindi, Russian, Uzbek, Amharic, Hebrew, Arabic
+- [Got a new Android TV? 12 free apps to install first](https://telev.app/guide/best-apps-new-android-tv/): free apps worth installing on a new Android TV or Google TV, also in Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Malay, Hindi, Russian, Ukrainian, Polish, Vietnamese, Uzbek, Amharic, Hebrew, Arabic
 
 ## Home page in other languages
 
@@ -51,6 +51,8 @@ Key facts:
 - [Amharic](https://telev.app/am/)
 - [Hebrew](https://telev.app/he/)
 - [Arabic](https://telev.app/ar/)
+- [Japanese](https://telev.app/ja/) (site only; the app has no Japanese interface yet)
+- [Korean](https://telev.app/ko/) (site only; the app has no Korean interface yet)
 
 ## Telegram on TV by brand
 
@@ -67,7 +69,7 @@ Key facts:
 
 ## Sign-in help
 
-- [Sign-in help](https://telev.app/help/): all sign-in problems, also in Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Malay, Hindi, Russian, Ukrainian, Polish, Vietnamese, Uzbek, Amharic and Hebrew
+- [Sign-in help](https://telev.app/help/): all sign-in problems, also in Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Malay, Hindi, Russian, Ukrainian, Polish, Vietnamese, Uzbek, Amharic, Hebrew, Japanese and Korean
 - [Where is my Telegram login code?](https://telev.app/help/telegram-login-code/): TeleV never gets the code by SMS (since Feb 2023 Telegram sends SMS/call codes only to its official apps); it comes in the Telegram app, in the chat named "Telegram"; if the account is signed in nowhere else, sign in to the official app first; use the newest code
 - [How to sign in to Telegram on TV](https://telev.app/help/sign-in/): QR code on a TV, phone number on a phone, phone number format
 - [Telegram "too many attempts"](https://telev.app/help/too-many-attempts/): why Telegram pauses new codes, how long, and signing in with the QR code meanwhile
