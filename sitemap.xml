@@ -2786,6 +2786,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://telev.app/tv/airtel-xstream/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/hi/tv/airtel-xstream/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://telev.app/uk/guide/best-apps-new-android-tv/</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
