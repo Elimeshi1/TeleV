@@ -2796,6 +2796,36 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://telev.app/ar/help/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ar/help/telegram-login-code/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ar/help/sign-in/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ar/help/too-many-attempts/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ar/help/two-step-verification/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ar/help/cant-connect/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://telev.app/uk/guide/best-apps-new-android-tv/</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
