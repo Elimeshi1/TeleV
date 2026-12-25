@@ -33,7 +33,7 @@ Key facts:
 - [Which TVs can run Telegram](https://telev.app/devices/): supported and unsupported devices (also in es, pt, fr, de, it, tr, id, ms, hi, ru, uk, pl, vi, uz, am, he, ar: https://telev.app/<lang>/devices/)
 - [Can I get Telegram on my TV?](https://telev.app/check/): a 10-second checker that answers by TV brand and system (also in es, pt, fr, de, it, tr, id, ms, hi, ru, uk, pl, vi, uz, am, he, ar: https://telev.app/<lang>/check/)
 - Cast or mirror Telegram to a TV, localized: https://telev.app/<lang>/guide/cast-telegram-to-tv/ for es, pt, fr, de, it, tr, id, ms, hi, ru, uk, pl, vi, uz, am, he, ar
-- [Telegram on your TV, brand by brand](https://telev.app/tv/): whether TeleV runs on each TV brand and how to set it up, in all 18 site languages
+- [Telegram on your TV, brand by brand](https://telev.app/tv/): whether TeleV runs on each TV brand and how to set it up, in all 22 site languages
 - [Got a new Android TV? 12 free apps to install first](https://telev.app/guide/best-apps-new-android-tv/): free apps worth installing on a new Android TV or Google TV, also in Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Malay, Hindi, Russian, Ukrainian, Polish, Vietnamese, Uzbek, Amharic, Hebrew, Arabic
 
 ## Home page in other languages
