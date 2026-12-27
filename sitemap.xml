@@ -736,6 +736,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://telev.app/ja/devices/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ko/devices/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/fa/devices/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/bn/devices/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://telev.app/check/</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
@@ -823,6 +843,26 @@
   <url>
     <loc>https://telev.app/ar/check/</loc>
     <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ja/check/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ko/check/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/fa/check/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/bn/check/</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
