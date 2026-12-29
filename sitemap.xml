@@ -226,6 +226,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://telev.app/ja/guide/telegram-apk-android-tv/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ko/guide/telegram-apk-android-tv/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/fa/guide/telegram-apk-android-tv/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/bn/guide/telegram-apk-android-tv/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://telev.app/help/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
