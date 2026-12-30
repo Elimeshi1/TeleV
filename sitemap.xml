@@ -226,6 +226,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://telev.app/ja/guide/telegram-apk-android-tv/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ko/guide/telegram-apk-android-tv/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/fa/guide/telegram-apk-android-tv/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/bn/guide/telegram-apk-android-tv/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://telev.app/help/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
@@ -736,6 +756,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://telev.app/ja/devices/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ko/devices/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/fa/devices/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/bn/devices/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://telev.app/check/</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
@@ -823,6 +863,26 @@
   <url>
     <loc>https://telev.app/ar/check/</loc>
     <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ja/check/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ko/check/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/fa/check/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/bn/check/</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1008,6 +1068,26 @@
   <url>
     <loc>https://telev.app/ar/guide/best-apps-new-android-tv/</loc>
     <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ja/guide/best-apps-new-android-tv/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ko/guide/best-apps-new-android-tv/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/fa/guide/best-apps-new-android-tv/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/bn/guide/best-apps-new-android-tv/</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -2336,6 +2416,26 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://telev.app/ja/for-channels/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ko/for-channels/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/fa/for-channels/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/bn/for-channels/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://telev.app/telegram-qr-code/</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
@@ -2423,6 +2523,26 @@
   <url>
     <loc>https://telev.app/ar/telegram-qr-code/</loc>
     <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ja/telegram-qr-code/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/ko/telegram-qr-code/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/fa/telegram-qr-code/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://telev.app/bn/telegram-qr-code/</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
